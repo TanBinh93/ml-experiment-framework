@@ -1,0 +1,14 @@
+name: classification_mlp
+task: classification
+dataset: synthetic
+output_dir: outputs/classification_mlp
+model:
+  input_dim: 20
+  hidden_dims: [64, 32]
+  activation: relu
+training:
+  seed: 42
+  batch_size: 64
+  lr: 0.001
+  epochs: 10
+  early_stopping: 3

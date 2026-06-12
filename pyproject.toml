@@ -1,0 +1,36 @@
+[project]
+name = "ml-experiment-framework"
+version = "0.1.0"
+description = "A clean PyTorch experiment framework for classification and regression tasks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["machine learning", "pytorch", "experiment", "framework", "mlops"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.2",
+    "pyyaml>=6.0",
+    "tqdm>=4.0",
+    "matplotlib>=3.8"
+]
+
+[project.urls]
+"Source" = "https://github.com/username/ml-experiment-framework"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
