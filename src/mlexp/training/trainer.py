@@ -72,7 +72,7 @@ class Trainer:
     def train(self, model: nn.Module, train_loader: DataLoader, val_loader: DataLoader) -> None:
         model = self.prepare_model(model)
         self.optimizer = torch.optim.Adam(model.parameters(), lr=self.config.training.get("lr", 1e-3))
-        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(self.optimizer, patience=2, factor=0.5, verbose=False)
+        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(self.optimizer, patience=2, factor=0.5)
 
         max_epochs = self.config.training.get("epochs", 10)
         patience = self.config.training.get("early_stopping", 3)
