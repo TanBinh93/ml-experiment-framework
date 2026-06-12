@@ -7,9 +7,6 @@
 
 A professional, reusable machine learning experiment framework built with Python and PyTorch. This repository demonstrates a clean engineering approach for synthetic and public dataset experiments, including classification, regression, and image modeling.
 
-## Why this project exists
-
-This repository is designed to showcase strong software engineering skills for AI/R&D roles. It focuses on clear experiment configuration, reproducible training, modular design, and recruiter-friendly documentation.
 
 ## Features
 
